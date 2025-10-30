@@ -76,7 +76,7 @@
 
 2. 查看 [Issues](https://github.com/dynamicboy/JiguangIME/issues) 页面，看看是否有您能解决的问题。
 
-3. 参与讨论，在 [Discussions](https://github.com/dynamicoby/JiguangIME/discussions) 中提出您的想法和建议。
+3. 参与讨论，在 [Discussions](https://github.com/dynamicboy/JiguangIME/discussions) 中提出您的想法和建议。
 
 ## 📜 致敬与承诺
 
